@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zaya TV — Mídia Indoor em Movimento</title>
+    <meta name="description" content="Anuncie em telas digitais interativas instaladas em carros de aplicativo em Balneário Camboriú. Alcance clientes qualificados em um ambiente sem distrações.">
+    <link rel="stylesheet" href="style.css?v=3.2">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Leaflet.js (Map Library) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+</head>
+<body class="landing-body">
+    <!-- DECORATIVE GLOWS -->
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+
+    <!-- ========== HEADER ========== -->
+    <header class="app-header">
+        <div class="container header-container">
+            <a href="/" class="logo-link">
+                <img src="https://souzayatv.web.app/FUNDO_CREME_-_ZAYA-removebg-preview.png" alt="Zaya Logo" style="height: 38px; margin-left: -12px; margin-right: -4px;">
+                <span class="logo-wordmark"><em>Zaya</em> TV</span>
+            </a>
+            
+            <div class="tabs-navigation-wrap">
+            <nav class="tabs-navigation">
+                <a href="/" class="sn-item active" data-target-tab="tab-inicio">Início</a>
+                <a href="/portfolio#plano" class="sn-item" data-target-tab="plano">Plano do Negócio</a>
+                <a href="/portfolio#apresentacao-deck" class="sn-item" data-target-tab="apresentacao-deck">Apresentação Zaya TV</a>
+                <a href="/kiosk" class="sn-item" data-target-tab="tab-sistema">Sistema</a>
+            </nav>
+            </div>
+
+            <a href="https://wa.me/5547999999999" target="_blank" class="header-cta">
+                <span>Falar com Assessor</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+        </div>
+    </header>
+
+
+
+    <main style="flex: 1;">
+        <!-- TAB 1: INICIO -->
+        <section id="tab-inicio" class="tab-content active">
+            <div class="hero-presentation">
+                <div class="container hero-grid">
+                    <div class="hero-text-content">
+                        <span class="badge">Mídia Indoor em Movimento</span>
+                        <h1 class="section-title-large">Sua marca no <span>foco da atenção</span> urbana.</h1>
+                        <p class="text-lead">
+                            Instalamos telas digitais interativas dentro de carros de aplicativo em Balneário Camboriú e região. Alcance clientes em um ambiente sem distrações.
+                        </p>
+                        <div class="hero-cta-group">
+                            <button class="btn-primary" onclick="document.querySelector('[data-tab=apresentacao-deck]').click();">
+                                <span>Ver Apresentação Zaya</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                            </button>
+                            <button class="btn-secondary" onclick="document.querySelector('[data-tab=plano]').click();">
+                                <span>Ver Plano de Negócios</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- CLEAN VSL-STYLE VIDEO PLAYER -->
+                    <div class="hero-video-wrapper">
+                        <video class="hero-clean-video" autoplay loop muted playsinline controls id="hero-backseat-video">
+                            <source src="zaya-backseat.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+            </div>
+
+            <!-- METRICAS DE ATENÇÃO -->
+            <div class="metrics-section">
+                <div class="container">
+                    <div class="metrics-header-title">Desempenho médio por plano</div>
+                    <div class="glass-card">
+                        
+                        <!-- Cards de Destaque no Topo -->
+                        <div class="metrics-top-highlights">
+                            <div class="metric-highlight-card">
+                                <div class="highlight-num">~70%</div>
+                                <div class="highlight-label">Taxa de retenção e atenção visual qualificada</div>
+                            </div>
+                            <div class="metric-highlight-card">
+                                <div class="highlight-num">40+</div>
+                                <div class="highlight-label">Passageiros diários impactados por carro ativo</div>
+                            </div>
+                        </div>
+
+                        <!-- Tabela Grande e Azul de Métricas Abaixo -->
+                        <div class="metrics-large-table-wrapper">
+                            <table class="metrics-table-large">
+                                <thead>
+                                    <tr>
+                                        <th>Métrica Operacional</th>
+                                        <th>Estimativa de Desempenho</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Carros simultâneos em operação</td>
+                                        <td>5 veículos</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Média de operação diária</td>
+                                        <td>8 a 10 horas</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Intervalo de exibição dos anúncios</td>
+                                        <td>A cada 3 minutos</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Duração de cada inserção de anúncio</td>
+                                        <td>15 segundos</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Média de exibições diárias (total da frota)</td>
+                                        <td>800 a 1.000 exibições</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Estimativa de exibições mensais (26 dias)</td>
+                                        <td>20.800 a 26.000 exibições</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Estimativa de passageiros impactados por mês</td>
+                                        <td>5.200 a 6.500 passageiros</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tempo médio de exposição por viagem</td>
+                                        <td>15 a 20 minutos</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- BENEFÍCIOS -->
+            <div class="benefits-section">
+                <div class="container">
+                    <div class="section-intro-center">
+                        <span class="section-tag">Diferenciais</span>
+                        <h2 class="section-title-large">Por que a Zaya TV é o melhor <span>complemento de branding</span>?</h2>
+                    </div>
+                    <div class="benefits-grid-three">
+                        <div class="glass-card benefit-card-exclusive">
+                            <div class="benefit-icon-wrapper">🎯</div>
+                            <h3>Atenção Exclusiva</h3>
+                            <p>Diferente de outdoors que dividem a atenção das ruas ou do feed saturado do Instagram, a Zaya TV opera num ambiente fechado com proximidade visual total e baixa distração do passageiro.</p>
+                        </div>
+                        <div class="glass-card benefit-card-exclusive">
+                            <div class="benefit-icon-wrapper">⚡</div>
+                            <h3>Recorrência Urbana</h3>
+                            <p>Campanhas distribuídas dinamicamente por uma frota em circulação física contínua pela cidade, fixando a imagem da sua marca no cotidiano local de Balneário Camboriú.</p>
+                        </div>
+                        <div class="glass-card benefit-card-exclusive">
+                            <div class="benefit-icon-wrapper">💎</div>
+                            <h3>Posicionamento</h3>
+                            <p>Layouts limpos, displays interativos elegantes de 8 a 12 polegadas e foco na valorização do branding e na autoridade de marca dos parceiros anunciantes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAPA DE COBERTURA REGIONAL -->
+            <div class="coverage-section">
+                <div class="container coverage-grid">
+                    <div class="coverage-info">
+                        <span class="section-tag">Cobertura Regional</span>
+                        <h2 class="section-title-large">Dominando visualmente as <span>cidades estratégicas</span>.</h2>
+                        <p class="text-lead" style="margin-bottom: 20px;">
+                            Nossa frota de motoristas parceiros circula diariamente nas zonas de maior adensamento populacional, turismo e tráfego comercial da região.
+                        </p>
+                        <div class="region-list">
+                            <div class="region-item active" data-region="bc">
+                                <div class="region-name"><span class="region-dot"></span>Balneário Camboriú</div>
+                                <div class="region-stats">5 carros ativos</div>
+                            </div>
+                            <div class="region-item locked" data-region="itajai">
+                                <div class="region-name"><span class="region-dot"></span>Itajaí <span class="lock-badge">🔒 Em breve</span></div>
+                                <div class="region-stats">Bloqueado</div>
+                            </div>
+                            <div class="region-item locked" data-region="camboriu">
+                                <div class="region-name"><span class="region-dot"></span>Camboriú <span class="lock-badge">🔒 Em breve</span></div>
+                                <div class="region-stats">Bloqueado</div>
+                            </div>
+                            <div class="region-item locked" data-region="navegantes">
+                                <div class="region-name"><span class="region-dot"></span>Navegantes <span class="lock-badge">🔒 Em breve</span></div>
+                                <div class="region-stats">Bloqueado</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="coverage-map-wrapper">
+                        <div id="leaflet-coverage-map"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 2, 3, 4: PORTFOLIO TABS (Apresentacao, Plano, Deck) -->
+        
+
+        <!-- ==========================================
+             TAB 1: APRESENTAÇÃO INSTITUCIONAL
+             ========================================== -->
+        <section id="apresentacao" class="tab-content active">
+        <!-- Em branco conforme solicitado -->
+    </section>
+
+        <!-- ==========================================
+             TAB 2: PLANO ZAYA TV (Business Plan Reader)
+             ========================================== -->
+        <section id="plano" class="tab-content">
+            <div class="container plan-section">
+                <div class="section-intro-center" style="margin-bottom: 40px; text-align: left; max-width: 100%;">
+                    <span class="badge">Documento Estratégico</span>
+                    <h1 class="section-title-large">PLANO DE NEGÓCIO — <span>ZAYA TV</span></h1>
+                    <p class="text-lead" style="max-width: 800px;">
+                        Material exclusivo para investidores, parceiros comerciais e estruturação de expansão regional. Use o painel abaixo para navegar pelas seções do plano estratégico.
+                    </p>
+                </div>
+
+                <div class="plan-container-layout">
+                    <!-- Left Sidebar Nav -->
+                    <div class="plan-sidebar">
+                        <div class="plan-nav-title">Navegação do Plano</div>
+                        <button class="plan-nav-btn active" data-section="resumo">1. Resumo Executivo</button>
+                        <button class="plan-nav-btn" data-section="oportunidade">2. Oportunidade de Mercado</button>
+                        <button class="plan-nav-btn" data-section="problemas">3. O Problema</button>
+                        <button class="plan-nav-btn" data-section="solucao">4. A Solução</button>
+                        <button class="plan-nav-btn" data-section="diferencial">5. Diferencial Competitivo</button>
+                        <button class="plan-nav-btn" data-section="modelo">6. Modelo de Negócio</button>
+                        <button class="plan-nav-btn" data-section="operacao">7. Modelo Operacional</button>
+                        <button class="plan-nav-btn" data-section="publico">8. Público-Alvo</button>
+                        <button class="plan-nav-btn" data-section="crescimento">9. Estratégia de Crescimento</button>
+                        <button class="plan-nav-btn" data-section="barreiras">10. Barreiras e Riscos</button>
+                        <button class="plan-nav-btn" data-section="visao">11. Visão de Longo Prazo</button>
+                    </div>
+
+                    <!-- Right Document Content -->
+                    <div class="plan-content-box">
+                        
+                        <!-- 1. RESUMO EXECUTIVO -->
+                        <div id="resumo" class="plan-doc-section active">
+                            <div class="plan-doc-header">
+                                <h2>1. Resumo Executivo</h2>
+                                <span class="subtitle">Visão geral do modelo e transformação da mídia embarcada</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A <strong>Zaya TV</strong> é uma empresa de mídia urbana criada para transformar veículos de aplicativo em canais modernos de distribuição de marca.</p>
+                                <p>A empresa instala telas digitais dentro de carros de aplicativo para exibir anúncios de empresas locais durante as viagens dos passageiros, criando um ambiente de publicidade com alta atenção, proximidade visual e recorrência urbana.</p>
+                                
+                                <div class="plan-quote">
+                                    <p>O problema das empresas já não é apenas alcançar pessoas. O verdadeiro desafio passou a ser construir lembrança de marca.</p>
+                                </div>
+                                
+                                <p>Enquanto mídias tradicionais disputam atenção em ambientes saturados, a Zaya opera em um contexto diferente: um ambiente fechado, com baixa distração e tempo prolongado de exposição.</p>
+                                
+                                <p>A empresa não se posiciona como concorrente do digital, mas como complemento estratégico focado em:</p>
+                                <ul style="margin: 16px 0 16px 24px; color: var(--gray-600); font-weight: 500; display: flex; flex-direction: column; gap: 8px;">
+                                    <li><strong>Branding local:</strong> presença onde o cliente mora e consome.</li>
+                                    <li><strong>Recorrência visual:</strong> anúncios frequentes na rotina das pessoas.</li>
+                                    <li><strong>Presença urbana:</strong> frota rodando pelas ruas e bairros constantemente.</li>
+                                    <li><strong>Memorização de marca:</strong> foco em construir valor de marca e lembrança de longo prazo.</li>
+                                </ul>
+                                <p>A Zaya atua inicialmente em <strong>Balneário Camboriú e região</strong>, mercado com forte circulação urbana, turismo intenso e alta concentração de negócios locais que dependem diretamente de reconhecimento regional.</p>
+                            </div>
+                        </div>
+
+                        <!-- 2. OPORTUNIDADE DE MERCADO -->
+                        <div id="oportunidade" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>2. Oportunidade de Mercado</h2>
+                                <span class="subtitle">A crise de atenção e a carência de mídias físicas locais eficientes</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>O mercado publicitário vive uma crise crescente de atenção. Os canais tradicionais estão saturados e a mídia digital tornou-se inflacionada e fugaz.</p>
+                                
+                                <div class="plan-list-grid">
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">📉</div>
+                                        <div>
+                                            <div class="plan-card-title">Perda de Impacto Físico</div>
+                                            <div class="plan-card-desc">Outdoors tradicionais perderam impacto pela saturação visual urbana e a rápida passagem de carros.</div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">💸</div>
+                                        <div>
+                                            <div class="plan-card-title">Custo Digital Elevado</div>
+                                            <div class="plan-card-desc">Os leilões de anúncios digitais aumentam o custo constantemente, enquanto usuários pulam anúncios rapidamente.</div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">📍</div>
+                                        <div>
+                                            <div class="plan-card-title">Dificuldade Local</div>
+                                            <div class="plan-card-desc">Empresas locais possuem dificuldades crescentes para construir uma presença forte e consistente na cidade.</div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">🚀</div>
+                                        <div>
+                                            <div class="plan-card-title">Mercado Inicial</div>
+                                            <div class="plan-card-desc">A mídia embarcada no Brasil está no início, com baixo profissionalismo operacional, abrindo caminho para consolidação.</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <p>Negócios locais continuam dependendo fortemente de reconhecimento regional, recorrência visual, circulação física da marca e fortalecimento de percepção urbana.</p>
+                                <p>Existe atualmente uma lacuna clara entre a performance digital e a construção de presença local recorrente. É exatamente nesse espaço de atenção cativa que a Zaya opera.</p>
+                            </div>
+                        </div>
+
+                        <!-- 3. PROBLEMA QUE A EMPRESA RESOLVE -->
+                        <div id="problemas" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>3. O Problema que a Empresa Resolve</h2>
+                                <span class="subtitle">As três dores que enfraquecem a eficácia publicitária atual</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A Zaya soluciona de forma pragmática três grandes problemas que assolam marcas de todos os portes:</p>
+                                
+                                <div style="display: flex; flex-direction: column; gap: 20px; margin-top: 24px;">
+                                    <div style="background: var(--gray-50); border-left: 4px solid #ef4444; padding: 20px; border-radius: 4px;">
+                                        <h4 style="font-family: 'Outfit'; font-weight: 700; font-size: 17px; margin-bottom: 8px; color: #b91c1c;">1. Baixa retenção de atenção</h4>
+                                        <p style="font-size: 14px; color: var(--gray-600); margin: 0;">Grande parte da publicidade moderna possui poucos segundos de exposição efetiva. Pessoas pulam, fecham ou desviam os olhos em tempo recorde.</p>
+                                    </div>
+                                    
+                                    <div style="background: var(--gray-50); border-left: 4px solid #ef4444; padding: 20px; border-radius: 4px;">
+                                        <h4 style="font-family: 'Outfit'; font-weight: 700; font-size: 17px; margin-bottom: 8px; color: #b91c1c;">2. Saturação digital</h4>
+                                        <p style="font-size: 14px; color: var(--gray-600); margin: 0;">Empresas disputam a atenção do usuário no feed constantemente ao lado de centenas de concorrentes e distrações infinitas.</p>
+                                    </div>
+                                    
+                                    <div style="background: var(--gray-50); border-left: 4px solid #ef4444; padding: 20px; border-radius: 4px;">
+                                        <h4 style="font-family: 'Outfit'; font-weight: 700; font-size: 17px; margin-bottom: 8px; color: #b91c1c;">3. Falta de presença urbana recorrente</h4>
+                                        <p style="font-size: 14px; color: var(--gray-600); margin: 0;">Negócios locais encontram grande dificuldade em manter o reconhecimento visual constante e físico dentro dos limites do seu ecossistema de atendimento.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4. A SOLUÇÃO -->
+                        <div id="solucao" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>4. A Solução Zaya TV</h2>
+                                <span class="subtitle">A transformação de veículos de aplicativo em canais de mídia</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A Zaya transforma veículos de aplicativo em canais móveis de publicidade urbana altamente direcionada.</p>
+                                <p>A empresa instala telas digitais de <strong>8 a 12 polegadas</strong> atrás dos bancos dianteiros dos veículos parceiros. Durante as viagens, o formato oferece benefícios estruturais únicos:</p>
+                                
+                                <ul style="margin: 20px 0 20px 24px; color: var(--gray-600); display: flex; flex-direction: column; gap: 12px; font-weight: 500;">
+                                    <li><span style="color: var(--blue); font-weight: 800;">✓</span> <strong>Proximidade Visual:</strong> O passageiro permanece a poucos centímetros da tela durante toda a corrida.</li>
+                                    <li><span style="color: var(--blue); font-weight: 800;">✓</span> <strong>Baixa Concorrência:</strong> Não há outros banners, posts ou notificações competindo pela atenção naquele momento.</li>
+                                    <li><span style="color: var(--blue); font-weight: 800;">✓</span> <strong>Tempo Prolongado:</strong> O tempo médio de exposição à tela é imensamente superior ao de outdoors ou mídias digitais rápidas.</li>
+                                    <li><span style="color: var(--blue); font-weight: 800;">✓</span> <strong>Distribuição Dinâmica:</strong> Os anúncios circulam em tempo real por diferentes bairros da cidade.</li>
+                                </ul>
+
+                                <div class="plan-quote">
+                                    <p>A proposta não é apenas gerar visualizações. A proposta é construir presença física de marca.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 5. DIFERENCIAL COMPETITIVO -->
+                        <div id="diferencial" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>5. Diferencial Competitivo</h2>
+                                <span class="subtitle">A união estratégica entre mobilidade e branding exclusivo</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>O principal diferencial da Zaya não está apenas na tecnologia utilizada, mas na combinação virtuosa de quatro pilares básicos:</p>
+                                
+                                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0;">
+                                    <div style="padding: 16px; border: 1px solid var(--gray-200); border-radius: 8px; background: var(--gray-50);">
+                                        <strong style="color: var(--blue); display: block; margin-bottom: 4px; font-family: 'Outfit';">1. Mobilidade Ativa</strong>
+                                        <span style="font-size: 13px; color: var(--gray-600);">Sua marca não fica estática, ela roda a cidade inteira na rota do cliente.</span>
+                                    </div>
+                                    <div style="padding: 16px; border: 1px solid var(--gray-200); border-radius: 8px; background: var(--gray-50);">
+                                        <strong style="color: var(--blue); display: block; margin-bottom: 4px; font-family: 'Outfit';">2. Atenção Prolongada</strong>
+                                        <span style="font-size: 13px; color: var(--gray-600);">Exposição qualificada por minutos, não frações de segundo.</span>
+                                    </div>
+                                    <div style="padding: 16px; border: 1px solid var(--gray-200); border-radius: 8px; background: var(--gray-50);">
+                                        <strong style="color: var(--blue); display: block; margin-bottom: 4px; font-family: 'Outfit';">3. Branding Local</strong>
+                                        <span style="font-size: 13px; color: var(--gray-600);">Parceria focada no fortalecimento e na reputação regional.</span>
+                                    </div>
+                                    <div style="padding: 16px; border: 1px solid var(--gray-200); border-radius: 8px; background: var(--gray-50);">
+                                        <strong style="color: var(--blue); display: block; margin-bottom: 4px; font-family: 'Outfit';">4. Presença Qualificada</strong>
+                                        <span style="font-size: 13px; color: var(--gray-600);">Visual refinado, telas limpas e posicionamento de alta autoridade.</span>
+                                    </div>
+                                </div>
+
+                                <p>Enquanto outdoors possuem poucos segundos de impacto, anúncios digitais competem em feeds caóticos e mídias tradicionais carecem de interação, a Zaya opera em <strong>ambiente fechado com proximidade física, exposição duradoura e circulação constante.</strong></p>
+                            </div>
+                        </div>
+
+                        <!-- 6. MODELO DE NEGÓCIO -->
+                        <div id="modelo" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>6. Modelo de Negócio</h2>
+                                <span class="subtitle">Monetização recorrente, previsibilidade e fontes de receita</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A receita da empresa é baseada na <strong>comercialização recorrente de espaços publicitários mensais</strong> na rede de veículos parceiros. Os anunciantes contratam campanhas recorrentes com duração mínima definida, permitindo previsibilidade financeira e escalabilidade operacional.</p>
+                                
+                                <h3 style="font-size: 1.2rem; margin-top: 32px; margin-bottom: 16px; font-family: 'Outfit'; font-weight: 700;">Fontes de Receita Principais:</h3>
+                                <div class="plan-list-grid">
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">💳</div>
+                                        <div>
+                                            <div class="plan-card-title">1. Planos Mensais de Publicidade</div>
+                                            <div class="plan-card-desc">Principal motor financeiro. Inclui anúncios estáticos, em vídeo, campanhas exclusivas e ações especiais.</div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">🎬</div>
+                                        <div>
+                                            <div class="plan-card-title">2. Produção de Conteúdo</div>
+                                            <div class="plan-card-desc">Serviço agregado de criação de peças, vídeos e artes voltadas para as telas da Zaya TV.</div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">🚗</div>
+                                        <div>
+                                            <div class="plan-card-title">3. Expansão de Frota</div>
+                                            <div class="plan-card-desc">Monetização direta por escala e densidade, ampliando os pontos físicos de exibição do mercado.</div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-list-card">
+                                        <div class="plan-card-icon">⭐</div>
+                                        <div>
+                                            <div class="plan-card-title">4. Projetos Especiais</div>
+                                            <div class="plan-card-desc">Ações sazonais (verão, feriados), patrocínios regionais e ativações especiais na cidade.</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 7. MODELO OPERACIONAL -->
+                        <div id="operacao" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>7. Modelo Operacional</h2>
+                                <span class="subtitle">Estrutura e critérios da rede de parceiros motoristas</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A operação funciona de maneira fluida através de uma rede de motoristas parceiros cuidadosamente selecionados.</p>
+                                
+                                <h3 style="font-size: 1.15rem; font-family:'Outfit'; font-weight:700; margin: 24px 0 12px;">Critérios de Seleção de Motoristas:</h3>
+                                <ul style="margin: 0 0 24px 24px; color: var(--gray-600); display: flex; flex-direction: column; gap: 8px;">
+                                    <li><strong>Frequência operacional:</strong> motoristas que atuam em tempo integral de forma consistente.</li>
+                                    <li><strong>Qualidade do veículo:</strong> automóveis modernos, higienizados e de categorias superiores nos apps.</li>
+                                    <li><strong>Avaliação em aplicativos:</strong> prioridade para motoristas com altas notas e bom histórico.</li>
+                                    <li><strong>Circulação diária:</strong> rotas com foco em zonas comerciais de Balneário Camboriú e proximidades.</li>
+                                </ul>
+
+                                <p>Após a aprovação, o equipamento (tablet e suporte reforçado anti-furto) é instalado, a tela passa a integrar o ecossistema digital da Zaya e a veiculação se inicia, operando diariamente pela malha urbana.</p>
+                            </div>
+                        </div>
+
+                        <!-- 8. PÚBLICO-ALVO -->
+                        <div id="publico" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>8. Público-Alvo Anunciante</h2>
+                                <span class="subtitle">Segmentos de alta sinergia com a mídia indoor local</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A Zaya possui altíssima aderência com empresas locais que dependem diretamente da circulação e presença física de marca para impulsionar suas vendas regionais. Segmentos prioritários:</p>
+                                
+                                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px;">
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🍕 Restaurantes</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🏖️ Turismo & Lazer</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">💪 Academias</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🏢 Imobiliárias</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🏥 Clínicas & Consultórios</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🏗️ Construtoras</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🎟️ Eventos & Festas</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🛍️ Comércio Local</div>
+                                    <div style="background: var(--gray-50); border: 1px solid var(--gray-200); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; font-size: 14px;">🛠️ Prestadores de Serviço</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 9. ESTRATÉGIA DE CRESCIMENTO -->
+                        <div id="crescimento" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>9. Estratégia de Crescimento</h2>
+                                <span class="subtitle">Foco em densidade regional e expansão em anéis estratégicos</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A expansão da empresa será baseada na <strong>densidade regional antes da amplitude geográfica</strong>. O objetivo inicial não é uma expansão nacional acelerada e sim o domínio visual do ecossistema local.</p>
+                                
+                                <div class="plan-quote">
+                                    <p>A estratégia é: dominar visualmente regiões específicas antes de expandir a operação.</p>
+                                </div>
+
+                                <h3 style="font-size: 1.15rem; font-family:'Outfit'; font-weight:700; margin: 24px 0 12px;">Cronograma de Zonas:</h3>
+                                <ul style="margin: 0 0 24px 24px; color: var(--gray-600); display: flex; flex-direction: column; gap: 8px;">
+                                    <li><strong>Fase 1 (Atual):</strong> Balneário Camboriú, Itajaí, Camboriú e Navegantes (Foco em consolidação regional).</li>
+                                    <li><strong>Fase 2:</strong> Expansão regional estruturada com padronização operacional (Cidades vizinhas de SC).</li>
+                                    <li><strong>Fase 3:</strong> Modelagem de expansão escalável via licenciamento ou franquias.</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 10. BARREIRAS COMPETITIVAS & RISCOS -->
+                        <div id="barreiras" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>10. Barreiras Competitivas & Análise de Riscos</h2>
+                                <span class="subtitle">Branding como barreira ativa e mitigação de vulnerabilidades</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A Zaya constrói suas barreiras de mercado baseada em ativos intangíveis de valor: <strong>marca forte, posicionamento de prestígio, relacionamento local estreito e alta densidade operacional.</strong></p>
+                                
+                                <p style="margin-bottom: 24px;">Entendemos que mídia é percepção. Por isso, o branding de alta autoridade será o pilar central das barreiras de concorrência.</p>
+
+                                <h3 style="font-size: 1.15rem; font-family:'Outfit'; font-weight:700; margin-bottom: 12px;">Principais Riscos e Mitigações:</h3>
+                                <div class="risks-accordion">
+                                    <div class="risk-item">
+                                        <div class="risk-header">⚙️ Riscos Operacionais <span class="risk-arrow">▼</span></div>
+                                        <div class="risk-body" style="display: none;">
+                                            Envolve a manutenção técnica das telas, o controle da integridade física dos tablets e o suporte operacional da frota. Mitigado por rotinas preventivas e termos contratuais com motoristas parceiros.
+                                        </div>
+                                    </div>
+                                    <div class="risk-item">
+                                        <div class="risk-header">💼 Riscos Comerciais <span class="risk-arrow">▼</span></div>
+                                        <div class="risk-body" style="display: none;">
+                                            Dificuldade inicial na educação do mercado local e na comprovação direta de retorno (ROI) no início da operação. Mitigado por estudos de caso, cupons interativos e relatórios mensais.
+                                        </div>
+                                    </div>
+                                    <div class="risk-item">
+                                        <div class="risk-header">🛡️ Risco Estratégico <span class="risk-arrow">▼</span></div>
+                                        <div class="risk-body" style="display: none;">
+                                            Possibilidade de comoditização do serviço de tela embarcada. Mitigado agressivamente pelo investimento constante em branding de luxo e parcerias de alto impacto na cidade.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 11. VISÃO DE LONGO PRAZO -->
+                        <div id="visao" class="plan-doc-section">
+                            <div class="plan-doc-header">
+                                <h2>11. Visão de Longo Prazo</h2>
+                                <span class="subtitle">O futuro da atenção urbana e ecossistema dinâmico de mídia</span>
+                            </div>
+                            <div class="plan-text-block">
+                                <p>A Zaya TV não pretende ser apenas uma empresa prestadora de telas publicitárias dentro de automóveis.</p>
+                                
+                                <div class="plan-quote">
+                                    <p>A visão da empresa é construir uma rede urbana de atenção ativa e distribuição física inteligente de marcas.</p>
+                                </div>
+
+                                <p>No longo prazo, o objetivo é consolidar a companhia como:</p>
+                                <ul style="margin: 16px 0 24px 24px; color: var(--gray-600); display: flex; flex-direction: column; gap: 8px;">
+                                    <li>Referência nacional absoluta em mídia embarcada digital de tráfego urbano.</li>
+                                    <li>A maior plataforma integrada de branding físico regional do Brasil.</li>
+                                    <li>Uma rede moderna, ágil e em tempo real de publicidade em trânsito.</li>
+                                </ul>
+
+                                <p>Acreditamos piamente que o futuro da publicidade local será desenhado na perfeita sintonia entre <strong>mobilidade, recorrência urbana, proximidade física e a presença constante no dia a dia das pessoas.</strong></p>
+                            </div>
+                        </div>
+
+                    </div> <!-- plan-content-box -->
+                </div> <!-- plan-container-layout -->
+            </div> <!-- plan-section container -->
+        </section>
+
+        <!-- ==========================================
+             TAB 3: APRESENTAÇÃO DECK (SLIDES SCROLL CONTAINER)
+             ========================================== -->
+        <section id="apresentacao-deck" class="tab-content">
+            <div class="container presentation-section">
+                <!-- NEW DECK LAYOUT WITH SCROLL WRAPPER -->
+                <div class="deck-container">
+                    <div class="slides-scroll-container">
+                        <div class="slide-card active" data-slide="1">
+                            <div class="slide-bg-animation"></div>
+                            <div class="slide-capa-content">
+                                <span class="slide-badge-glow">Infraestrutura DOOH em Movimento</span>
+                                <div class="slide-logo-wrapper">
+                                    <div class="logo-glow-effect"></div>
+                                    <img src="https://souzayatv.web.app/FUNDO_CREME_-_ZAYA-removebg-preview.png" alt="Zaya TV" class="slide-logo" onerror="this.onerror=null; this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 35%22><text x=%225%22 y=%2225%22 fill=%22%232D5BFF%22 font-family=%22Outfit%22 font-size=%2222%22 font-weight=%22900%22 letter-spacing=%221px%22>ZAYA</text><text x=%2272%22 y=%2225%22 fill=%22%230B1120%22 font-family=%22Outfit%22 font-size=%2222%22 font-weight=%22900%22>TV</text></svg>';">
+                                </div>
+                                <h2 class="slide-brand-title"><span class="brand-blue">Zaya</span> TV</h2>
+                                <h1 class="slide-main-title-large">
+                                    Conectando sua marca ao cotidiano urbano.
+                                </h1>
+                                <p class="slide-subtitle-description">
+                                    Sua marca no foco da atenção urbana.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 2: CONTEXTO DE MERCADO -->
+                        <div class="slide-card" data-slide="2">
+                            <div class="slide-grid-two">
+                                <div class="slide-text-col">
+                                    <span class="slide-badge">Dores & Oportunidades</span>
+                                    <h2 class="slide-title">A Crise da Atenção no Mercado</h2>
+                                    <p class="slide-text-highlight">
+                                        O maior desafio das marcas locais é conquistar a atenção e a lembrança das pessoas.
+                                    </p>
+                                    <p class="slide-text-paragraph" style="margin-bottom: 20px;">
+                                        Canais digitais estão saturados e caros, enquanto as mídias físicas tradicionais viraram paisagem passiva.
+                                    </p>
+                                    
+                                    <div class="market-pains-list">
+                                        <div class="market-pain-item">
+                                            <div class="pain-icon-wrapper">📉</div>
+                                            <div class="pain-text">
+                                                <h4>Dispersão de Mídias Físicas</h4>
+                                                <p>Outdoors tradicionais viraram paisagem e reduzem o tempo de impacto visual a frações de segundo.</p>
+                                            </div>
+                                        </div>
+                                        <div class="market-pain-item">
+                                            <div class="pain-icon-wrapper">📱</div>
+                                            <div class="pain-text">
+                                                <h4>Saturação Digital (CAC Alto)</h4>
+                                                <p>Custos online crescentes disputam espaço em feeds caóticos com milissegundos de foco do usuário.</p>
+                                            </div>
+                                        </div>
+                                        <div class="market-pain-item">
+                                            <div class="pain-icon-wrapper">🧠</div>
+                                            <div class="pain-text">
+                                                <h4>Baixa Memorização</h4>
+                                                <p>Dificuldade extrema para construir presença recorrente e lembrança de marca no dia a dia da cidade.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+ 
+                                <div class="slide-visual-col">
+                                    <div class="opportunity-card-exclusive">
+                                        <span class="opp-badge">Oportunidade</span>
+                                        <h3>A Janela de Atenção Cativa</h3>
+                                        <p class="opp-desc">
+                                            Aproveitamos o tempo de deslocamento urbano do passageiro em um ambiente confortável, de foco direto e sem distrações.
+                                        </p>
+                                        
+                                        <div class="opp-features">
+                                            <div class="opp-feat-box">
+                                                <span class="opp-icon">🚗</span>
+                                                <div>
+                                                    <h5>Mobilidade Ativa</h5>
+                                                    <p>Exposição em movimento nas rotas comerciais mais valorizadas da cidade.</p>
+                                                </div>
+                                            </div>
+                                            <div class="opp-feat-box">
+                                                <span class="opp-icon">🎯</span>
+                                                <div>
+                                                    <h5>Atenção Conectada</h5>
+                                                    <p>Exposição prolongada em ambiente interno e confortável sem concorrência visual.</p>
+                                                </div>
+                                            </div>
+                                            <div class="opp-feat-box">
+                                                <span class="opp-icon">🚀</span>
+                                                <div>
+                                                    <h5>Branding Local</h5>
+                                                    <p>Associação direta e constante com a rotina de consumo diária da região.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 3: O QUE É A ZAYA TV -->
+                        <div class="slide-card" data-slide="3">
+                            <div class="slide-grid-two">
+                                <div class="slide-text-col">
+                                    <span class="slide-badge">Conceito</span>
+                                    <h2 class="slide-title">Plataforma de Atenção Urbana</h2>
+                                    <p class="slide-text-highlight">
+                                        Telas digitais interativas integradas a veículos de aplicativo de alta circulação.
+                                    </p>
+                                    <p class="slide-text-paragraph" style="margin-bottom: 24px;">
+                                        Exposição duradoura e natural dentro do campo de visão natural do passageiro.
+                                    </p>
+                                    
+                                    <div class="solution-steps-list">
+                                        <div class="solution-step-item">
+                                            <span class="step-number">01</span>
+                                            <div class="step-info">
+                                                <h4>Rotas Nobres</h4>
+                                                <p>Veículos parceiros cobrem as áreas comerciais de maior interesse diariamente.</p>
+                                            </div>
+                                        </div>
+                                        <div class="solution-step-item">
+                                            <span class="step-number">02</span>
+                                            <div class="step-info">
+                                                <h4>Exposição Direta</h4>
+                                                <p>Telas de alta definição exibem anúncios de forma contínua e confortável.</p>
+                                            </div>
+                                        </div>
+                                        <div class="solution-step-item">
+                                            <span class="step-number">03</span>
+                                            <div class="step-info">
+                                                <h4>Ação Imediata</h4>
+                                                <p>Interação direta via QR Code para sites, WhatsApp de vendas ou ofertas.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="slide-visual-col">
+                                    <div class="slide-video-mockup">
+                                        <div class="video-overlay-pulse"></div>
+                                        <video class="slide-embedded-video" loop muted playsinline id="slide2-video">
+                                            <source src="zaya-backseat.mp4" type="video/mp4">
+                                        </video>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                        <!-- SLIDE 4: OPERAÇÃO E QUALIDADE DA FROTA -->
+                        <div class="slide-card" data-slide="4">
+                            <div class="slide-grid-two">
+                                <!-- LADO ESQUERDO: TECNOLOGIA & CONTROLE -->
+                                <div class="slide-dashboard-col">
+                                    <span class="slide-badge">Controle Operacional</span>
+                                    <h2 class="slide-title">Infraestrutura e Tecnologia</h2>
+                                    <p class="slide-text-paragraph" style="margin-bottom: 24px;">
+                                        Tecnologia centralizada para gerenciamento remoto e seguro de campanhas.
+                                    </p>
+                                    
+                                    <div class="tech-features-list">
+                                        <div class="tech-feature-card">
+                                            <div class="tech-feat-icon-wrapper">📺</div>
+                                            <div class="tech-feat-details">
+                                                <h4>Monitoramento Remoto</h4>
+                                                <p>Controle ativo e atualização de campanhas em tempo real.</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="tech-feature-card">
+                                            <div class="tech-feat-icon-wrapper">🔗</div>
+                                            <div class="tech-feat-details">
+                                                <h4>Interatividade QR Code</h4>
+                                                <p>Integração com QR Code para campanhas interativas e conversões.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- QR Code Connection -->
+                                    <div class="qr-connection-box-horizontal">
+                                        <div class="qr-placeholder">
+                                            <svg viewBox="0 0 21 21" class="qr-svg" style="width: 100%; height: 100%;">
+                                                <path fill="currentColor" d="M0,0h1v1h-1zM1,0h1v1h-1zM2,0h1v1h-1zM3,0h1v1h-1zM4,0h1v1h-1zM5,0h1v1h-1zM6,0h1v1h-1zM8,0h1v1h-1zM12,0h1v1h-1zM14,0h1v1h-1zM15,0h1v1h-1zM16,0h1v1h-1zM17,0h1v1h-1zM18,0h1v1h-1zM19,0h1v1h-1zM20,0h1v1h-1zM0,1h1v1h-1zM6,1h1v1h-1zM8,1h1v1h-1zM9,1h1v1h-1zM14,1h1v1h-1zM20,1h1v1h-1zM0,2h1v1h-1zM2,2h1v1h-1zM3,2h1v1h-1zM4,2h1v1h-1zM6,2h1v1h-1zM9,2h1v1h-1zM12,2h1v1h-1zM14,2h1v1h-1zM16,2h1v1h-1zM17,2h1v1h-1zM18,2h1v1h-1zM20,2h1v1h-1zM0,3h1v1h-1zM2,3h1v1h-1zM3,3h1v1h-1zM4,3h1v1h-1zM6,3h1v1h-1zM8,3h1v1h-1zM10,3h1v1h-1zM11,3h1v1h-1zM14,3h1v1h-1zM16,3h1v1h-1zM17,3h1v1h-1zM18,3h1v1h-1zM20,3h1v1h-1zM0,4h1v1h-1zM2,4h1v1h-1zM3,4h1v1h-1zM4,4h1v1h-1zM6,4h1v1h-1zM8,4h1v1h-1zM9,4h1v1h-1zM12,4h1v1h-1zM14,4h1v1h-1zM16,4h1v1h-1zM17,4h1v1h-1zM18,4h1v1h-1zM20,4h1v1h-1zM0,5h1v1h-1zM6,5h1v1h-1zM11,5h1v1h-1zM12,5h1v1h-1zM14,5h1v1h-1zM20,5h1v1h-1zM0,6h1v1h-1zM1,6h1v1h-1zM2,6h1v1h-1zM3,6h1v1h-1zM4,6h1v1h-1zM5,6h1v1h-1zM6,6h1v1h-1zM8,6h1v1h-1zM10,6h1v1h-1zM12,6h1v1h-1zM14,6h1v1h-1zM15,6h1v1h-1zM16,6h1v1h-1zM17,6h1v1h-1zM18,6h1v1h-1zM19,6h1v1h-1zM20,6h1v1h-1zM8,7h1v1h-1zM9,7h1v1h-1zM10,7h1v1h-1zM11,7h1v1h-1zM0,8h1v1h-1zM1,8h1v1h-1zM2,8h1v1h-1zM3,8h1v1h-1zM4,8h1v1h-1zM5,8h1v1h-1zM6,8h1v1h-1zM14,8h1v1h-1zM19,8h1v1h-1zM20,8h1v1h-1zM0,9h1v1h-1zM2,9h1v1h-1zM5,9h1v1h-1zM7,9h1v1h-1zM8,9h1v1h-1zM9,9h1v1h-1zM10,9h1v1h-1zM11,9h1v1h-1zM17,9h1v1h-1zM18,9h1v1h-1zM20,9h1v1h-1zM1,10h1v1h-1zM2,10h1v1h-1zM5,10h1v1h-1zM6,10h1v1h-1zM8,10h1v1h-1zM9,10h1v1h-1zM12,10h1v1h-1zM13,10h1v1h-1zM17,10h1v1h-1zM18,10h1v1h-1zM1,11h1v1h-1zM2,11h1v1h-1zM3,11h1v1h-1zM4,11h1v1h-1zM7,11h1v1h-1zM8,11h1v1h-1zM9,11h1v1h-1zM11,11h1v1h-1zM14,11h1v1h-1zM15,11h1v1h-1zM16,11h1v1h-1zM18,11h1v1h-1zM20,11h1v1h-1zM0,12h1v1h-1zM2,12h1v1h-1zM3,12h1v1h-1zM5,12h1v1h-1zM6,12h1v1h-1zM7,12h1v1h-1zM8,12h1v1h-1zM9,12h1v1h-1zM13,12h1v1h-1zM14,12h1v1h-1zM15,12h1v1h-1zM18,12h1v1h-1zM19,12h1v1h-1zM8,13h1v1h-1zM10,13h1v1h-1zM11,13h1v1h-1zM13,13h1v1h-1zM14,13h1v1h-1zM16,13h1v1h-1zM19,13h1v1h-1zM20,13h1v1h-1zM0,14h1v1h-1zM1,14h1v1h-1zM2,14h1v1h-1zM3,14h1v1h-1zM4,14h1v1h-1zM5,14h1v1h-1zM6,14h1v1h-1zM10,14h1v1h-1zM11,14h1v1h-1zM13,14h1v1h-1zM14,14h1v1h-1zM15,14h1v1h-1zM16,14h1v1h-1zM17,14h1v1h-1zM18,14h1v1h-1zM0,15h1v1h-1zM6,15h1v1h-1zM11,15h1v1h-1zM14,15h1v1h-1zM18,15h1v1h-1zM0,16h1v1h-1zM2,16h1v1h-1zM3,16h1v1h-1zM4,16h1v1h-1zM6,16h1v1h-1zM9,16h1v1h-1zM11,16h1v1h-1zM12,16h1v1h-1zM14,16h1v1h-1zM16,16h1v1h-1zM18,16h1v1h-1zM0,17h1v1h-1zM2,17h1v1h-1zM3,17h1v1h-1zM4,17h1v1h-1zM6,17h1v1h-1zM9,17h1v1h-1zM12,17h1v1h-1zM13,17h1v1h-1zM14,17h1v1h-1zM18,17h1v1h-1zM0,18h1v1h-1zM2,18h1v1h-1zM3,18h1v1h-1zM4,18h1v1h-1zM6,18h1v1h-1zM8,18h1v1h-1zM9,18h1v1h-1zM10,18h1v1h-1zM14,18h1v1h-1zM15,18h1v1h-1zM16,18h1v1h-1zM17,18h1v1h-1zM18,18h1v1h-1zM0,19h1v1h-1zM6,19h1v1h-1zM9,19h1v1h-1zM10,19h1v1h-1zM11,19h1v1h-1zM12,19h1v1h-1zM0,20h1v1h-1zM1,20h1v1h-1zM2,20h1v1h-1zM3,20h1v1h-1zM4,20h1v1h-1zM5,20h1v1h-1zM6,20h1v1h-1zM10,20h1v1h-1z" />
+                                            </svg>
+                                        </div>
+                                        <div class="qr-details-horizontal">
+                                            <h4>Pontes Físico-Digitais</h4>
+                                            <p>Passageiros apontam o celular e são direcionados imediatamente.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- LADO DIREITO: PADRÃO DE FROTA -->
+                                <div class="slide-fleet-col">
+                                    <span class="slide-badge">Padrão de Conforto</span>
+                                    <h2 class="slide-title">Qualidade e Parceria</h2>
+                                    <p class="slide-text-paragraph" style="margin-bottom: 24px;">
+                                        Padrão rigoroso de seleção de frota para valorização da sua marca.
+                                    </p>
+                                    
+                                    <div class="fleet-indicators-list">
+                                        <div class="fleet-indicator-card">
+                                            <span class="indicator-icon">⭐</span>
+                                            <div class="indicator-details">
+                                                <h4>Motoristas Parceiros (4.5+)</h4>
+                                                <p>Motoristas selecionados com notas altas e tempo de plataforma.</p>
+                                            </div>
+                                        </div>
+                                        <div class="fleet-indicator-card">
+                                            <span class="indicator-icon">🚗</span>
+                                            <div class="indicator-details">
+                                                <h4>Veículos de Alto Padrão</h4>
+                                                <p>Veículos inspecionados, modernos e em excelente conservação.</p>
+                                            </div>
+                                        </div>
+                                        <div class="fleet-indicator-card">
+                                            <span class="indicator-icon">🧼</span>
+                                            <div class="indicator-details">
+                                                <h4>Higienização e Conforto</h4>
+                                                <p>Garantia de veículos inspecionados, limpos e confortáveis para campanhas qualificadas.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SLIDE 5: DADOS DOS ANÚNCIOS -->
+                        <div class="slide-card" data-slide="5">
+                            <div class="slide-grid-two">
+                                <div class="slide-text-col">
+                                    <span class="slide-badge">Métricas</span>
+                                    <h2 class="slide-title">Dados dos Anúncios</h2>
+                                    <p class="slide-text-highlight">
+                                        Estrutura operacional e projeções de alcance calculadas para a frota ativa.
+                                    </p>
+                                    
+                                    <div class="operation-cards-list-large">
+                                        <div class="operation-kpi-row">
+                                            <div class="kpi-block-large">
+                                                <div class="kpi-num-large">5</div>
+                                                <div class="kpi-label-large">Veículos ativos simultâneos</div>
+                                            </div>
+                                            <div class="kpi-block-large">
+                                                <div class="kpi-num-large">800 - 1k</div>
+                                                <div class="kpi-label-large">Inserções diárias na frota</div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="operation-kpi-row">
+                                            <div class="kpi-block-large">
+                                                <div class="kpi-num-large">20.8k - 26k</div>
+                                                <div class="kpi-label-large">Exibições mensais estimadas</div>
+                                            </div>
+                                            <div class="kpi-block-large">
+                                                <div class="kpi-num-large">15 - 20m</div>
+                                                <div class="kpi-label-large">Atenção qualificada por corrida</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="metrics-slide-description-block" style="margin-top: 24px;">
+                                        <p style="font-size: 0.95rem; line-height: 1.5; color: var(--gray-600); margin: 0;">
+                                            *Médias calculadas com anúncios de 15s a cada 3 minutos, de 8 a 10h/dia por 26 dias/mês.
+                                        </p>
+                                    </div>
+                                </div>
+ 
+                                <div class="slide-visual-col" style="display: flex; flex-direction: column; gap: 20px;">
+                                    <div class="glass-card-metrics-table-large">
+                                        <h4 class="metrics-table-title-large">
+                                            Resumo Geral do Alcance
+                                        </h4>
+                                        <table class="metrics-table-compact-large">
+                                            <tbody>
+                                                <tr>
+                                                    <td>Carros ativos simultâneos</td>
+                                                    <td class="highlight-val">5</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Operação diária média</td>
+                                                    <td>8 a 10 horas</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Inserção do anúncio</td>
+                                                    <td>A cada 3 min</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Duração do anúncio</td>
+                                                    <td>15 segundos</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Exibições diárias totais</td>
+                                                    <td>800 a 1.000</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Exibições mensais estimadas</td>
+                                                    <td class="highlight-val">20.800 a 26.000</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Passageiros impactados/mês</td>
+                                                    <td class="highlight-val">5.200 a 6.500</td>
+                                                </tr>
+                                                <tr>
+                                                    <td>Tempo de foco por viagem</td>
+                                                    <td>15 a 20 min</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    
+                                    <div class="metrics-slide-conclusion-large">
+                                        <p>
+                                            <strong>Entrega Estratégica:</strong> A Zaya insere marcas de forma próxima na rotina diária da cidade, fortalecendo a lembrança e percepção urbana.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                        <!-- SLIDE 6: NOSSOS PLANOS -->
+                        <div class="slide-card" data-slide="6">
+                            <div class="slide-plans-header">
+                                <span class="slide-badge">Investimento Estratégico</span>
+                                <h2 class="slide-title">Planos Zaya TV</h2>
+                                <p class="slide-subtitle">Soluções estratégicas para sua marca construir presença local e lembrança constante.</p>
+                            </div>
+                            
+                            <div class="slide-plans-grid-large">
+                                <!-- PLANO 6 MESES -->
+                                <div class="slide-plan-card-large featured-large">
+                                    <div class="plan-card-header-large">
+                                        <span class="plan-badge-large">Semestral</span>
+                                        <h3>Plano Semestral</h3>
+                                        <div class="plan-price-large hidden-price">
+                                            <span class="currency-large">R$ </span>
+                                            <span class="amount-large">275</span>
+                                            <span class="period-large">/mês</span>
+                                        </div>
+                                        <p class="plan-desc-large">Maior custo-benefício para presença contínua e fixação de marca.</p>
+                                    </div>
+                                    <ul class="plan-features-large">
+                                        <li><span>✔</span> Vídeo dinâmico (15s) e Foto normal em tela ativa</li>
+                                        <li><span>✔</span> Integração de QR Code para captura de leads</li>
+                                        <li><span>✔</span> Exposição rotativa frequente em toda a frota</li>
+                                        <li><span>✔</span> Promoções, ofertas e lançamentos em destaque</li>
+                                        <li><span>✔</span> Suporte e troca de criativos simplificada</li>
+                                    </ul>
+                                    <div class="plan-target-large">
+                                        <strong>Foco:</strong> Construção sólida de marca e atração constante de clientes locais.
+                                    </div>
+                                </div>
+                                
+                                <!-- PLANO MENSAL -->
+                                <div class="slide-plan-card-large">
+                                    <div class="plan-card-header-large">
+                                        <span class="plan-badge-large">Mensal</span>
+                                        <h3>Plano Mensal</h3>
+                                        <div class="plan-price-large hidden-price">
+                                            <span class="currency-large">R$ </span>
+                                            <span class="amount-large">375</span>
+                                            <span class="period-large">/mês</span>
+                                        </div>
+                                        <p class="plan-desc-large">Flexibilidade total para campanhas pontuais de curto prazo.</p>
+                                    </div>
+                                    <ul class="plan-features-large">
+                                        <li><span>✔</span> Vídeo dinâmico (15s) e Foto normal em tela ativa</li>
+                                        <li><span>✔</span> Integração de QR Code para captura de leads</li>
+                                        <li><span>✔</span> Exposição rotativa frequente em toda a frota</li>
+                                        <li><span>✔</span> Promoções, ofertas e lançamentos em destaque</li>
+                                        <li><span>✔</span> Suporte e troca de criativos simplificada</li>
+                                    </ul>
+                                    <div class="plan-target-large">
+                                        <strong>Foco:</strong> Promoções de curto prazo e flexibilidade estratégica.
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- PLANS FOOTER BUTTON -->
+                            <div class="plans-slide-footer">
+                                <button class="btn-primary btn-toggle-prices">
+                                    <span>Mostrar Valores</span>
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+                                </button>
+                                <button class="btn-secondary btn-open-plans-modal" style="margin-left: 16px;">
+                                    <span>Ver Comparativo Completo</span>
+                                </button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- SLIDES CONTROLS -->
+                    <div class="deck-controls">
+                        <button class="deck-arrow-btn prev-slide">←</button>
+                        
+                        <div class="deck-dots">
+                            <span class="deck-dot active" data-slide="1"></span>
+                            <span class="deck-dot" data-slide="2"></span>
+                            <span class="deck-dot" data-slide="3"></span>
+                            <span class="deck-dot" data-slide="4"></span>
+                            <span class="deck-dot" data-slide="5"></span>
+                            <span class="deck-dot" data-slide="6"></span>
+                        </div>
+
+                        <!-- Fullscreen Button -->
+                        <button class="btn-fullscreen" id="btn-fullscreen-toggle" title="Modo Apresentação (Tela Cheia)">
+                            <span>🖥️ Apresentação</span>
+                        </button>
+                        
+                        <button class="deck-arrow-btn next-slide">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    
+
+        <!-- TAB 5: SISTEMA -->
+        <section id="tab-sistema" class="tab-content">
+            <div class="container" style="padding-top: 40px; padding-bottom: 20px;">
+                <div class="sistema-nav-tabs" style="display: flex; justify-content: center; gap: 16px; margin-bottom: 30px;">
+                    <button class="btn-primary" id="btn-show-kiosk" style="border: 2px solid var(--blue);">Simulador de Tela</button>
+                    <button class="btn-secondary" id="btn-show-portal" style="border: 2px solid var(--gray-200);">Portal do Anunciante</button>
+                </div>
+            </div>
+            
+            <div id="sistema-kiosk-view">
+                
+        <div class="container">
+            <div class="kiosk-intro">
+                <span class="badge">Experiência de Bordo</span>
+                <h1 class="kiosk-title">Simulador de <span>Tela de Bordo</span></h1>
+                <p class="kiosk-subtitle">
+                    Esta é a interface que os passageiros interagem dentro dos veículos parceiros. Experimente os anúncios reais e jogue o quiz de entretenimento abaixo.
+                </p>
+            </div>
+
+            <!-- SIMULATOR TABLET FRAME -->
+            <div class="tablet-device-mock">
+                <div class="tablet-bezel">
+                    <div class="tablet-camera"></div>
+                    
+                    <div class="tablet-screen-container">
+                        <!-- HEADER STATUS BAR -->
+                        <div class="tablet-status-bar">
+                            <div class="status-left">
+                                <span class="status-live-dot"></span>
+                                <span class="status-live-text">ZAYA TV • AO VIVO</span>
+                            </div>
+                            <div class="status-center">
+                                <span class="status-vehicle-id">Frota BC — Carro #04</span>
+                            </div>
+                            <div class="status-right">
+                                <span class="status-weather">☀️ BC 24°C</span>
+                                <span class="status-time" id="kiosk-clock">15:15</span>
+                            </div>
+                        </div>
+
+                        <!-- MAIN GRID (Ad Player + Widgets Panel) -->
+                        <div class="tablet-main-grid">
+                            
+                            <!-- ADVERTISER MEDIA SIDE (LEFT) -->
+                            <div class="tablet-media-col">
+                                <div class="tablet-video-wrapper">
+                                    <video class="tablet-main-video" id="kiosk-ad-video" autoplay muted playsinline>
+                                        <source src="zaya-real-1.mp4" type="video/mp4">
+                                    </video>
+                                    
+                                    <!-- Dynamic ad metadata overlay -->
+                                    <div class="ad-media-info-overlay">
+                                        <span class="ad-current-tag">Campanha Patrocinada</span>
+                                        <div class="ad-current-title-row">
+                                            <h3 class="ad-current-title" id="kiosk-ad-title">Zaya TV Outdoor</h3>
+                                            <span class="ad-current-duration" id="kiosk-ad-timer">15s</span>
+                                        </div>
+                                        <!-- Progress bar -->
+                                        <div class="ad-media-progress-bar">
+                                            <div class="ad-media-progress-fill" id="kiosk-ad-progress"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- INTERACTIVE UTILITIES SIDE (RIGHT) -->
+                            <div class="tablet-widgets-col">
+                                <div class="widgets-tabs-content">
+                                    
+                                    <!-- TAB CONTENT 1: QUIZ GAME (Default) -->
+                                    <div class="widget-panel-tab active" id="panel-quiz">
+                                        <div class="widget-panel-header">
+                                            <span class="widget-panel-icon">🧠</span>
+                                            <div class="widget-panel-meta">
+                                                <h4>Quiz BC Inteligente</h4>
+                                                <p>Acerte e ganhe descontos</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="quiz-game-box" id="quiz-container">
+                                            <div class="quiz-question-block">
+                                                <p class="quiz-question" id="quiz-question-text">Qual é a altura aproximada do maior arranha-céu de Balneário Camboriú (One Tower)?</p>
+                                            </div>
+                                            <div class="quiz-options-list" id="quiz-options">
+                                                <button class="quiz-opt-btn" data-correct="false">190 metros</button>
+                                                <button class="quiz-opt-btn" data-correct="false">240 metros</button>
+                                                <button class="quiz-opt-btn" data-correct="true">290 metros</button>
+                                                <button class="quiz-opt-btn" data-correct="false">350 metros</button>
+                                            </div>
+                                            <div class="quiz-result-banner" id="quiz-feedback" style="display: none;">
+                                                <span class="feedback-icon">🎉</span>
+                                                <p class="feedback-text">Resposta Correta! Você é fera.</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- TAB CONTENT 2: NEWS / INFO -->
+                                    <div class="widget-panel-tab" id="panel-news">
+                                        <div class="widget-panel-header">
+                                            <span class="widget-panel-icon">📰</span>
+                                            <div class="widget-panel-meta">
+                                                <h4>Giro de Notícias BC</h4>
+                                                <p>O que acontece na região</p>
+                                            </div>
+                                        </div>
+                                        <div class="news-list-box">
+                                            <div class="news-item">
+                                                <span class="news-badge">TURISMO</span>
+                                                <h5 class="news-item-title">FG Big Wheel registra recorde de visitantes no último fim de semana em BC.</h5>
+                                                <span class="news-time-ago">Há 2 horas</span>
+                                            </div>
+                                            <div class="news-item">
+                                                <span class="news-badge">CLIMA</span>
+                                                <h5 class="news-item-title">Previsão indica sol firme e mar calmo para os próximos três dias na Praia Central.</h5>
+                                                <span class="news-time-ago">Há 4 horas</span>
+                                            </div>
+                                            <div class="news-item">
+                                                <span class="news-badge">CULTURA</span>
+                                                <h5 class="news-item-title">Festival Gastronômico local reúne mais de 30 restaurantes com menus exclusivos.</h5>
+                                                <span class="news-time-ago">Há 6 horas</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- TAB CONTENT 3: COUPONS -->
+                                    <div class="widget-panel-tab" id="panel-coupons">
+                                        <div class="widget-panel-header">
+                                            <span class="widget-panel-icon">🏷️</span>
+                                            <div class="widget-panel-meta">
+                                                <h4>Cupons Exclusivos</h4>
+                                                <p>Escaneie e economize localmente</p>
+                                            </div>
+                                        </div>
+                                        <div class="coupons-container-box">
+                                            <div class="coupon-item-card">
+                                                <div class="coupon-main-info">
+                                                    <span class="coupon-brand">Madrugadão BC</span>
+                                                    <span class="coupon-value">15% OFF</span>
+                                                    <p class="coupon-rules">Válido para todo o cardápio hoje.</p>
+                                                </div>
+                                                <div class="coupon-qr-block">
+                                                    <img src="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23fff%22/><path d=%22M10 10h30v30h-30zm40 0h10v10h-10zm10 10h10v10h-10zm-10 10h10v10h-10zm20-20h20v30h-20zm-70 40h10v10h-10zm20 0h20v10h-20zm30 0h10v10h-10zm20 0h10v20h-10zm-70 20h20v20h-20zm30 0h10v10h-10zm10 10h20v10h-20zm-20 10h10v10h-10zm30 0h20v10h-20z%22 fill=%22%23000%22/></svg>" alt="QR Code" class="coupon-qr-img">
+                                                    <span class="qr-scan-label">Apontar Câmera</span>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="coupon-item-card">
+                                                <div class="coupon-main-info">
+                                                    <span class="coupon-brand">Acqualand Boat</span>
+                                                    <span class="coupon-value">R$ 50 Desc.</span>
+                                                    <p class="coupon-rules">Desconto em passeios de lancha.</p>
+                                                </div>
+                                                <div class="coupon-qr-block">
+                                                    <img src="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23fff%22/><path d=%22M10 10h30v30h-30zm40 0h10v10h-10zm10 10h10v10h-10zm-10 10h10v10h-10zm20-20h20v30h-20zm-70 40h10v10h-10zm20 0h20v10h-20zm30 0h10v10h-10zm20 0h10v20h-10zm-70 20h20v20h-20zm30 0h10v10h-10zm10 10h20v10h-20zm-20 10h10v10h-10zm30 0h20v10h-20z%22 fill=%22%23000%22/></svg>" alt="QR Code" class="coupon-qr-img">
+                                                    <span class="qr-scan-label">Apontar Câmera</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                </div>
+
+                                <!-- WIDGET NAV TABS (BOTTOM OF WIDGET SIDE) -->
+                                <div class="widgets-nav-bar">
+                                    <button class="widget-nav-btn active" data-widget="panel-quiz">
+                                        <span class="btn-icon">🧠</span>
+                                        <span class="btn-text">Quiz BC</span>
+                                    </button>
+                                    <button class="widget-nav-btn" data-widget="panel-news">
+                                        <span class="btn-icon">📰</span>
+                                        <span class="btn-text">Notícias</span>
+                                    </button>
+                                    <button class="widget-nav-btn" data-widget="panel-coupons">
+                                        <span class="btn-icon">🏷️</span>
+                                        <span class="btn-text">Cupons</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- TABLET GLOBAL BOTTOM NAVIGATION (Simulating operating system bar) -->
+                        <div class="tablet-os-nav-bar">
+                            <button class="os-system-btn" id="btn-kiosk-prev">⏮️ Anterior</button>
+                            <div class="os-nav-indicators">
+                                <span class="os-indicator-dot active" data-ad-idx="0"></span>
+                                <span class="os-indicator-dot" data-ad-idx="1"></span>
+                            </div>
+                            <button class="os-system-btn" id="btn-kiosk-next">Próximo ⏭️</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SIMULATOR CONTROL BAR -->
+            <div class="simulator-controls-bar">
+                <div class="sim-status-card">
+                    <strong style="color: var(--blue);">Modo de Simulação Ativo</strong>
+                    <span>Use os botões abaixo para controlar os anúncios ou interagir com o tablet de bordo.</span>
+                </div>
+                <div class="sim-actions-group">
+                    <button class="btn-primary" id="btn-sim-play-ad1">Tocar Anúncio 1 (Vugo)</button>
+                    <button class="btn-primary" id="btn-sim-play-ad2">Tocar Anúncio 2 (Pepsi)</button>
+                    <a href="https://wa.me/5547999999999" target="_blank" class="btn-secondary">Quero Anunciar</a>
+                </div>
+            </div>
+        </div>
+    
+            </div>
+            
+            <div id="sistema-portal-view" style="display: none;">
+                
+        <div class="container portal-grid-container">
+            
+            <!-- SIDEBAR NAV -->
+            <aside class="portal-sidebar-nav">
+                <button class="portal-side-btn active" data-portal-tab="dash-overview">📊 Dashboard Geral</button>
+                <button class="portal-side-btn" data-portal-tab="dash-map">🚗 Rastreamento Frota</button>
+                <button class="portal-side-btn" data-portal-tab="dash-upload">🎬 Upload de Mídia</button>
+            </aside>
+
+            <!-- CONTENT WINDOW -->
+            <div class="portal-content-window">
+                
+                <!-- 1. DASHBOARD OVERVIEW SECTION -->
+                <section class="portal-section-tab active" id="dash-overview">
+                    <div class="portal-section-header">
+                        <h2>Visão Geral do Desempenho</h2>
+                        <p>Resultados acumulados das campanhas ativas em circulação.</p>
+                    </div>
+
+                    <!-- STATS CARDS -->
+                    <div class="portal-stats-row">
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">👁️</div>
+                            <div class="stat-meta">
+                                <span class="stat-title">Exibições Totais</span>
+                                <strong class="stat-number">12.450</strong>
+                                <span class="stat-trend trend-up">▲ 8.4% esta semana</span>
+                            </div>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">📲</div>
+                            <div class="stat-meta">
+                                <span class="stat-title">Leads via QR Code</span>
+                                <strong class="stat-number">312</strong>
+                                <span class="stat-trend trend-up">▲ 2.5% conv. média</span>
+                            </div>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">🚗</div>
+                            <div class="stat-meta">
+                                <span class="stat-title">Veículos na Frota</span>
+                                <strong class="stat-number">5 carros</strong>
+                                <span class="stat-trend">100% de cobertura BC</span>
+                            </div>
+                        </div>
+                        <div class="glass-card stat-card">
+                            <div class="stat-icon">💳</div>
+                            <div class="stat-meta">
+                                <span class="stat-title">Orçamento Mensal</span>
+                                <strong class="stat-number">R$ 490,00</strong>
+                                <span class="stat-trend text-blue">Vencimento em 12 dias</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GRAPH & MINI-MAP ROW -->
+                    <div class="portal-analytics-row">
+                        <!-- Chart Card -->
+                        <div class="glass-card chart-analytics-card">
+                            <h3>Visualizações Diárias (Últimos 7 dias)</h3>
+                            <div class="svg-chart-container">
+                                <svg viewBox="0 0 500 200" class="svg-line-chart">
+                                    <defs>
+                                        <linearGradient id="chart-gradient" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#2D5BFF" stop-opacity="0.4"/>
+                                            <stop offset="100%" stop-color="#2D5BFF" stop-opacity="0.0"/>
+                                        </linearGradient>
+                                    </defs>
+                                    
+                                    <!-- Grid lines -->
+                                    <line x1="30" y1="20" x2="480" y2="20" stroke="rgba(45,91,255,0.06)" stroke-width="1" />
+                                    <line x1="30" y1="65" x2="480" y2="65" stroke="rgba(45,91,255,0.06)" stroke-width="1" />
+                                    <line x1="30" y1="110" x2="480" y2="110" stroke="rgba(45,91,255,0.06)" stroke-width="1" />
+                                    <line x1="30" y1="155" x2="480" y2="155" stroke="rgba(45,91,255,0.06)" stroke-width="1" />
+                                    
+                                    <!-- Gradient area -->
+                                    <path d="M 40 155 Q 110 90 180 120 T 320 50 T 460 30 L 460 155 Z" fill="url(#chart-gradient)" />
+                                    
+                                    <!-- Smooth Line path -->
+                                    <path d="M 40 155 Q 110 90 180 120 T 320 50 T 460 30" fill="none" stroke="#2D5BFF" stroke-width="4" stroke-linecap="round" />
+                                    
+                                    <!-- Points on chart -->
+                                    <circle cx="40" cy="155" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    <circle cx="110" cy="90" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    <circle cx="180" cy="120" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    <circle cx="250" cy="80" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    <circle cx="320" cy="50" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    <circle cx="390" cy="45" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    <circle cx="460" cy="30" r="5" fill="#2D5BFF" stroke="#fff" stroke-width="2" />
+                                    
+                                    <!-- X axis labels -->
+                                    <text x="40" y="180" class="chart-text">Sex</text>
+                                    <text x="110" y="180" class="chart-text">Sáb</text>
+                                    <text x="180" y="180" class="chart-text">Dom</text>
+                                    <text x="250" y="180" class="chart-text">Seg</text>
+                                    <text x="320" y="180" class="chart-text">Ter</text>
+                                    <text x="390" y="180" class="chart-text">Qua</text>
+                                    <text x="460" y="180" class="chart-text">Qui</text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Mini map preview card -->
+                        <div class="glass-card fleet-preview-card">
+                            <div class="fleet-preview-title-row">
+                                <h3>Frota em Tempo Real</h3>
+                                <button class="btn-portal-action" onclick="document.querySelector('[data-portal-tab=dash-map]').click();">Ver Mapa Cheio</button>
+                            </div>
+                            <div class="mini-map-container-wrapper">
+                                <div id="portal-mini-map"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CAMPAIGN LIST -->
+                    <div class="glass-card portal-campaigns-table-card" style="margin-top: 24px;">
+                        <h3>Mídias Ativas na Frota</h3>
+                        <div class="table-scroll-wrapper">
+                            <table class="portal-campaigns-table">
+                                <thead>
+                                    <tr>
+                                        <th>Nome da Mídia</th>
+                                        <th>Tipo</th>
+                                        <th>Status</th>
+                                        <th>Duração</th>
+                                        <th>Exibições</th>
+                                        <th>Data Início</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Combo Madrugadão Double.mp4</strong></td>
+                                        <td>Vídeo 1080p</td>
+                                        <td><span class="status-pill status-active">● Ativo</span></td>
+                                        <td>15 segundos</td>
+                                        <td>8.450</td>
+                                        <td>10/05/2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Promoção Quarta-Feira Burguer.png</strong></td>
+                                        <td>Estático</td>
+                                        <td><span class="status-pill status-active">● Ativo</span></td>
+                                        <td>10 segundos</td>
+                                        <td>4.000</td>
+                                        <td>15/05/2026</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Inauguração Nova Loja.mp4</strong></td>
+                                        <td>Vídeo 1080p</td>
+                                        <td><span class="status-pill status-pending">🕒 Em aprovação</span></td>
+                                        <td>15 segundos</td>
+                                        <td>0</td>
+                                        <td>Aguardando</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 2. FLEET TRACKING SECTION -->
+                <section class="portal-section-tab" id="dash-map">
+                    <div class="portal-section-header">
+                        <h2>Rastreamento em Tempo Real</h2>
+                        <p>Monitore os veículos parceiros circulando pelas principais vias de Balneário Camboriú.</p>
+                    </div>
+
+                    <div class="glass-card full-map-portal-card">
+                        <div id="portal-full-fleet-map"></div>
+                    </div>
+                    
+                    <div class="fleet-map-legend-row">
+                        <div class="legend-item"><span class="legend-dot dot-moving"></span> Em Movimento (5 veículos)</div>
+                        <div class="legend-item"><span class="legend-dot dot-inactive"></span> Indisponíveis (0 veículos)</div>
+                    </div>
+                </section>
+
+                <!-- 3. UPLOAD MEDIA SECTION -->
+                <section class="portal-section-tab" id="dash-upload">
+                    <div class="portal-section-header">
+                        <h2>Upload de Novos Anúncios</h2>
+                        <p>Envie novos criativos (imagens ou vídeos) para aprovação e veiculação na frota.</p>
+                    </div>
+
+                    <div class="glass-card portal-upload-container">
+                        <div class="drag-drop-area-box" id="drag-drop-zone">
+                            <div class="upload-icon-label">📁</div>
+                            <h3>Arraste e solte o seu arquivo aqui</h3>
+                            <p>Formatos suportados: MP4 (vídeo até 15s) ou PNG/JPG (estático). Tamanho máx. 50MB.</p>
+                            <span class="btn-primary" style="margin-top: 16px;">Selecionar Arquivo</span>
+                            <input type="file" id="file-uploader-input" style="display: none;" accept="video/mp4, image/png, image/jpeg">
+                        </div>
+
+                        <!-- Progress Bar simulation -->
+                        <div class="upload-progress-box" id="upload-progress-box" style="display: none;">
+                            <div class="upload-file-details">
+                                <span class="file-name-txt" id="uploading-file-name">NomeDoArquivo.mp4</span>
+                                <span class="file-percent-txt" id="uploading-file-percentage">0%</span>
+                            </div>
+                            <div class="upload-progress-bar-bg">
+                                <div class="upload-progress-fill-bar" id="uploading-file-fill"></div>
+                            </div>
+                            <p class="upload-status-info-text">Fazendo upload para os servidores da Zaya TV. Aguarde...</p>
+                        </div>
+
+                        <!-- Success Alert -->
+                        <div class="upload-success-alert-card" id="upload-success-card" style="display: none;">
+                            <span class="success-icon-banner">🎉</span>
+                            <div>
+                                <h4>Mídia Enviada com Sucesso!</h4>
+                                <p>Sua mídia foi enviada para a nossa fila de controle de qualidade. A aprovação ocorre em até 12 horas úteis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div> <!-- portal-content-window -->
+        </div> <!-- container portal-grid-container -->
+    
+            </div>
+        </section>
+    </main>
+
+
+<footer class="app-footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <img src="https://souzayatv.web.app/FUNDO_CREME_-_ZAYA-removebg-preview.png" alt="Zaya TV" class="footer-logo" onerror="this.onerror=null; this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 35%22><text x=%225%22 y=%2225%22 fill=%22%232D5BFF%22 font-family=%22Outfit%22 font-size=%2222%22 font-weight=%22900%22 letter-spacing=%221px%22>ZAYA</text><text x=%2272%22 y=%2225%22 fill=%22%232D5BFF%22 font-family=%22Outfit%22 font-size=%2222%22 font-weight=%22900%22>TV</text></svg>';">
+                <p class="footer-copy">&copy; 2026 Zaya TV. Todos os direitos reservados. Mídia Digital Out-of-Home.</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html" class="footer-link">Início</a>
+                <a href="portfolio.html" class="footer-link">Portfólio & Plano</a>
+                <a href="kiosk.html" class="footer-link">Simulador Tela</a>
+                <a href="portal.html" class="footer-link">Portal Anunciante</a>
+                <a href="https://wa.me/5547999999999" target="_blank" class="footer-link">Suporte</a>
+            </div>
+        </div>
+    </footer>
+
+<div id="plans-details-modal" class="exclusive-modal-overlay">
+        <div class="exclusive-modal-card">
+            <button class="modal-close-btn" id="btn-close-modal">&times;</button>
+            <div class="modal-header">
+                <h2>Planos & Condições Zaya TV</h2>
+                <p>Nossos planos oferecem custos previsíveis para posicionamento de alto impacto urbano.</p>
+            </div>
+
+    <script src="app.js?v=3.1"></script>
+</body>
+</html>
