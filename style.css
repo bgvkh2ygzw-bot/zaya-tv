@@ -5152,4 +5152,22 @@ h1, h2, h3, h4, h5, h6 {
     .coverage-info {
         text-align: center;
     }
+
+    .header-container {
+        flex-direction: column;
+        height: auto;
+        padding: 16px 0;
+        gap: 16px;
+    }
+    
+    .tabs-navigation-wrap {
+        position: static;
+        transform: none;
+        width: 100%;
+    }
+    
+    .tabs-navigation {
+        width: 100%;
+        justify-content: flex-start;
+    }
 }
